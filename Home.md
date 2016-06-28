@@ -2,10 +2,12 @@
 
 ## modeltranslation
 
-docs: [django-modeltransaltion, readthedocs](http://django-modeltranslation.readthedocs.io/en/stable/index.html) 
+* duplicates translatable fields according to registered languages and registered model fields in the translation.py files.
+* docs: [django-modeltransaltion, readthedocs](http://django-modeltranslation.readthedocs.io/en/stable/index.html) 
 
-## WYSIWIG richtext editor
+## tinymce
 
-docs: [django-tinymce, readthedocs](http://django-tinymce.readthedocs.io/en/latest/)
+* WYSIWIG text editor API. Used mainly in the admin.
+* docs: [django-tinymce, readthedocs](http://django-tinymce.readthedocs.io/en/latest/)
 
 
