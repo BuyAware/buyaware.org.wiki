@@ -6,7 +6,7 @@
 ### modeltranslation
 ### pillow
 ### tinymce
-
+### photologue
 
 ## Settings
 
