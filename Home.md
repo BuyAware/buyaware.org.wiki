@@ -13,5 +13,5 @@
 ## tinymce
 
 * WYSIWIG text editor API. Used mainly in the admin.
-* docs: [django-tinymce, readthedocs](http://django-tinymce.readthedocs.io/en/latest/)
+* docs: [django-tinymce, readthedocs](http://django-tinymce.readthedocs.io/en/latest/), [https://www.tinymce.com/docs/](tinymce documentation)
 
