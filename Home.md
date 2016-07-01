@@ -14,3 +14,8 @@
 
 * WYSIWIG text editor API. Used mainly in the admin.
 * docs: [django-tinymce readthedocs](http://django-tinymce.readthedocs.io/en/latest/), [tinymce documentation](https://www.tinymce.com/docs/)
+
+## photologue
+
+* Django picture manager plugin, allows pictures to be stored and organised by galleries. Pictures can also be imported many at a time.
+* docs: [django-photologue readthedocs](https://django-photologue.readthedocs.io/en/stable/)
