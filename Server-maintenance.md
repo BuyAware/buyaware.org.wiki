@@ -6,8 +6,10 @@ Apply migrations to mySQL DB by running:
 
 ## custom python
 Use the custom python install that's in `~/custom-python`
+
 * for pip: `~/custom-python/bin/pip` (use this to install python add-ons for the deployment server)
 * for python: `~/custom-python/bin/python`
+
 To run the development server also use the custom python as so: `~/custom_python/bin/python ~/buyaware/manage.py runserver 127.0.1:62182`
 
 ## git
